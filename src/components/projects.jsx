@@ -11,6 +11,19 @@ function Projects() {
   ],
   repo: "https://github.com/manas1137/mern-login-reg",
 },
+{
+  name: "MERN E-Commerce Platform",
+  desc: "A full-stack MERN e-commerce application where users can browse products, add items to cart, and manage orders with an integrated admin dashboard.",
+  stack: ["React", "Node.js", "Express", "MongoDB"],
+  highlights: [
+    "User authentication system (login & registration)",
+    "Product browsing and shopping cart functionality",
+    "Admin dashboard for managing products",
+    "RESTful APIs built with Express",
+    "MongoDB database using Mongoose"
+  ],
+  repo: "https://github.com/manas1137/ecommerce-project"
+}
     
     
   ];
