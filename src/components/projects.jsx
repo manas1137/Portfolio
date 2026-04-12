@@ -38,7 +38,7 @@ function Projects() {
             </p>
             <h2 className="section-title mb-0">Selected work</h2>
           </div>
-          <a className="btn btn-outline-dark" href="https://github.com/yourgithub" target="_blank" rel="noreferrer">
+          <a className="btn btn-outline-dark" href="https://github.com/manas1137?tab=repositories" target="_blank" rel="noreferrer">
             View GitHub
           </a>
         </div>
